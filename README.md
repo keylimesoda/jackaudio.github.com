@@ -52,12 +52,12 @@ Desired line length maximum is 82 columns.
     [name to display](/faq/file.html)
 
 
-## Open considderations
+## Open considerations
 *  The downloadable files will have to be placed in the 'downloads' dir after
    cloning the repo. That's a hassle, but including them in this repo would just
    bloat the repo more and more with each release.
 *  a news/releases section
 * how to handle the '_site' dir? it needs to be included for easy deployment
   without running jekyll on the webserver side, on the other hand it holds a full
-  copy of the images and all binary files. AFAIK you cannot safely place thouse
+  copy of the images and all binary files. AFAIK you cannot safely place those
   files only in the '_site' dir, since this dir gets cleaned by jekyll.
